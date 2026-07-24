@@ -2,45 +2,33 @@ function Projects() {
 
   const projects = [
     {
-      title: "Book Management System",
-      description:
-        "Developed a web-based system to manage book records and related activities."
-    },
-    {
       title: "Personal Portfolio Website",
       description:
-        "Developed a React-based portfolio website to showcase my skills, qualifications, and projects."
+        "A responsive portfolio website developed using React, Bootstrap and CSS.",
+      tech: "React | Bootstrap | CSS"
     },
     {
       title: "Herbal Garden Management API",
       description:
-        "Developed a backend API using Node.js and Express to manage plant information."
+        "A REST API developed using Node.js and Express for managing herbal plants.",
+      tech: "Node.js | Express | JavaScript"
     },
     {
-      title: "Medical Image Processing Projects",
+      title: "Medical Image Processing",
       description:
-        "Performed image processing tasks using Python and OpenCV."
-    },
-    {
-      title: "Corporate Office Network Design",
-      description:
-        "Designed a corporate office network for 300 end-user devices using Cisco Packet Tracer as a team project."
-    },
-    {
-      title: "Statistical Data Analysis using Minitab",
-      description:
-        "Analyzed data and applied statistical methods using Minitab software."
+        "Image processing project using Python and OpenCV for medical image analysis.",
+      tech: "Python | OpenCV"
     }
   ];
 
 
   return (
-    <section id="projects" className="py-5">
+    <section id="projects" className="projects-section py-5">
 
       <div className="container">
 
-        <h2 className="text-center mb-4">
-          Projects
+        <h2 className="text-center mb-5">
+          My Projects
         </h2>
 
 
@@ -50,19 +38,17 @@ function Projects() {
 
             <div className="col-md-4 mb-4" key={index}>
 
-              <div className="card shadow h-100">
+              <div className="project-card">
 
-                <div className="card-body">
+                <h4>{project.title}</h4>
 
-                  <h5 className="card-title">
-                    {project.title}
-                  </h5>
+                <p>
+                  {project.description}
+                </p>
 
-                  <p className="card-text">
-                    {project.description}
-                  </p>
-
-                </div>
+                <span>
+                  {project.tech}
+                </span>
 
               </div>
 
@@ -71,6 +57,7 @@ function Projects() {
           ))}
 
         </div>
+
 
       </div>
 

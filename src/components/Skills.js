@@ -18,20 +18,20 @@ function Skills() {
   ];
 
   return (
-    <section id="skills" className="py-5 bg-light">
+    <section id="skills" className="skills-section py-5">
 
       <div className="container">
 
-        <h2 className="text-center mb-4">
-          Skills
+        <h2 className="text-center mb-5">
+          My Skills
         </h2>
 
         <div className="row">
 
           {skills.map((skill, index) => (
-            <div className="col-md-3 mb-3" key={index}>
+            <div className="col-md-3 col-sm-6 mb-4" key={index}>
 
-              <div className="card shadow text-center p-3">
+              <div className="skill-card shadow text-center p-4">
                 <h5>{skill}</h5>
               </div>
 

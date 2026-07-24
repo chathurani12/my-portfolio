@@ -1,9 +1,9 @@
 function Navbar() {
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-dark">
+    <nav className="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
       <div className="container">
 
-        <a className="navbar-brand" href="#home">
+        <a className="navbar-brand fw-bold" href="#home">
           Chathurani Dilrukshi
         </a>
 
@@ -15,6 +15,7 @@ function Navbar() {
         >
           <span className="navbar-toggler-icon"></span>
         </button>
+
 
         <div className="collapse navbar-collapse" id="navbarNav">
 
@@ -45,7 +46,7 @@ function Navbar() {
             </li>
 
             <li className="nav-item">
-              <a className="nav-link" href="#contact">
+              <a className="nav-link contact-link" href="#contact">
                 Contact
               </a>
             </li>
@@ -53,6 +54,7 @@ function Navbar() {
           </ul>
 
         </div>
+
       </div>
     </nav>
   );
